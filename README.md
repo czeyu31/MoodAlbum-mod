@@ -177,7 +177,7 @@ mkdir -p /home/ubuntu/family-care-app
 cd /home/ubuntu/family-care-app
 
 # 方式 1: 直接 git clone
-git clone https://github.com/Xcccy01/MoodAlbum.git .
+git clone https://github.com/czeyu31/MoodAlbum-mod.git .
 
 # 方式 2: 本地打包上传
 # 本地执行: npm run build && tar -czf deploy.tar.gz package.json package-lock.json server/ dist/ .env.example
