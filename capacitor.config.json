@@ -1,0 +1,11 @@
+{
+  "appId": "com.familycare.app",
+  "appName": "MoodAlbum",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
