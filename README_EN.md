@@ -23,6 +23,12 @@
 
 ---
 
+## Download APK
+
+👉 [Click here to download the latest APK](https://github.com/czeyu31/MoodAlbum-mod/releases/latest) (v1.5.0)
+
+---
+
 ## Original Project
 
 This project is based on [Xcccy01/MoodAlbum](https://github.com/Xcccy01/MoodAlbum) by **Xcccy**.
