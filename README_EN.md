@@ -175,7 +175,7 @@ mkdir -p /home/ubuntu/family-care-app
 cd /home/ubuntu/family-care-app
 
 # Option 1: git clone directly
-git clone https://github.com/Xcccy01/MoodAlbum.git .
+git clone https://github.com/czeyu31/MoodAlbum-mod.git .
 
 # Option 2: pack and upload from local
 # Local: npm run build && tar -czf deploy.tar.gz package.json package-lock.json server/ dist/ .env.example
